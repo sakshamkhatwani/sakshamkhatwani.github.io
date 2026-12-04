@@ -1,14 +1,14 @@
 # ---------------------------------------------------------------
 #  Site settings — edit these first
 # ---------------------------------------------------------------
-title: "Your Name"
+title: "Saksham Khatwani"
 description: "PhD student in Computer Science working on machine learning systems."
 url: "https://username.github.io"   # your GitHub Pages URL
 baseurl: ""                          # "" for username.github.io, "/repo-name" for a project site
 
 author:
-  name: "Your Name"
-  pronouns: "they/them"              # optional, leave "" to hide
+  name: "Saksham Khatwani"
+  pronouns: "he/him"              # optional, leave "" to hide
   position: "PhD Student"
   affiliation: "Department of Computer Science"
   institution: "Your University"
@@ -21,8 +21,8 @@ author:
 
 # Leave any of these blank to hide the icon
 social:
-  google_scholar: "https://scholar.google.com/citations?user=XXXXXXX"
-  github: "https://github.com/username"
+  google_scholar: "https://scholar.google.com/citations?user=o08-R_cAAAAJ&hl=en"
+  github: "https://github.com/sakshamkhatwani"
   dblp: ""
   orcid: ""
   semantic_scholar: ""
@@ -30,8 +30,8 @@ social:
   twitter: ""
   bluesky: ""
 
-# Your name as it appears in author lists — it gets bolded automatically
-highlight_name: "Your Name"
+# Saksham Khatwani as it appears in author lists — it gets bolded automatically
+highlight_name: "Saksham Khatwani"
 
 # Navigation (order matters)
 nav:
