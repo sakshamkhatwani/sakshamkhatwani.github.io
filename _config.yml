@@ -2,22 +2,22 @@
 #  Site settings — edit these first
 # ---------------------------------------------------------------
 title: "Saksham Khatwani"
-description: "PhD student in Computer Science working on machine learning systems."
-url: "https://username.github.io"   # your GitHub Pages URL
+description: "Researchers at CU Anschutz."
+url: "https://sakshamkhatwani.github.io"   # your GitHub Pages URL
 baseurl: ""                          # "" for username.github.io, "/repo-name" for a project site
 
 author:
   name: "Saksham Khatwani"
   pronouns: "he/him"              # optional, leave "" to hide
-  position: "PhD Student"
-  affiliation: "Department of Computer Science"
-  institution: "Your University"
-  institution_url: "https://www.example.edu"
-  advisor: "Prof. Advisor Name"       # optional
-  advisor_url: "https://example.edu/~advisor"
-  email: "you [at] example [dot] edu" # obfuscated on purpose
-  photo: "/assets/img/profile.svg"    # replace with profile.jpg
-  cv_pdf: "/assets/files/cv.pdf"      # drop your CV PDF here
+  position: "NLP Scientist"
+  affiliation: "Department of Biomedical Informatics"
+  institution: "University of Colorado Boulder"
+  institution_url: "https://medschool.cuanschutz.edu/dbmi"
+  advisor: "Prof. Yanjun Gao"       # optional
+  advisor_url: "https://www.larknlp.com/author/yanjun-gao-phd/"
+  email: "saksham [dot] khatwani [at] cuanschutz [dot] edu" # obfuscated on purpose
+  photo: "/assets/img/saksham_photo.png"    # replace with profile.jpg
+  cv_pdf: "https://drive.google.com/file/d/19OB-Q7iY6uxsveVUAIhOIXoNQCcLS_53/view?usp=sharing"      # drop your CV PDF here
 
 # Leave any of these blank to hide the icon
 social:
@@ -26,7 +26,7 @@ social:
   dblp: ""
   orcid: ""
   semantic_scholar: ""
-  linkedin: ""
+  linkedin: "https://www.linkedin.com/in/saksham-khatwani/"
   twitter: ""
   bluesky: ""
 
@@ -37,16 +37,16 @@ highlight_name: "Saksham Khatwani"
 nav:
   - title: About
     url: /
-  - title: Publications
-    url: /publications/
-  - title: Projects
-    url: /projects/
+  # - title: Publications
+  #   url: /publications/
+  # - title: Projects
+  #   url: /projects/
   - title: Teaching
     url: /teaching/
-  - title: Blog
-    url: /blog/
-  - title: CV
-    url: /cv/
+  # - title: Blog
+  #   url: /blog/
+  # - title: CV
+  #   url: /cv/
 
 # Optional: Google Analytics 4 ID, e.g. "G-XXXXXXX"
 google_analytics: ""
